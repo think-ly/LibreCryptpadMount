@@ -1,0 +1,44 @@
+[package]
+name = "cryptpad-mount"
+version = "0.1.0"
+edition = "2024"
+description = "Mount your CryptPad drive as a disk, from the system tray"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/think-ly/cryptpad-mount"
+
+[dependencies]
+anyhow = "1.0.105"
+base64 = "0.22"
+bytes = "1.12.2"
+crypto_secretbox = "0.1.1"
+dirs = "7.0.0"
+ed25519-dalek = "2"
+eframe = "0.38.0"
+fuser = { version = "0.15", default-features = false, features = ["abi-7-28"] }
+futures-util = "0.3.34"
+hex = "0.4.3"
+keyring = { version = "3", features = ["async-secret-service", "tokio", "crypto-rust"] }
+ksni = "0.3.8"
+libc = "0.2.191"
+# Nothing is ever logged: this removes every log message, the libraries' too,
+# from the program as it's compiled
+log = { version = "0.4.35", features = ["max_level_off", "release_max_level_off"] }
+md-5 = "0.10"
+png = "0.18"
+raw-window-handle = "0.6"
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "http2", "json"] }
+resvg = { version = "0.50", default-features = false }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.10"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "signal"] }
+tokio-tungstenite = { version = "0.30.0", default-features = false, features = ["connect", "rustls-tls-webpki-roots"] }
+toml = "1.2.3"
+winit = { version = "0.30", default-features = false, features = ["x11"] }
+x11rb = { version = "0.13", features = ["randr"] }
+zbus = { version = "5", default-features = false, features = ["tokio"] }
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 4

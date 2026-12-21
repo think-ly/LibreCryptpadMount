@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.think_ly.cryptpad_mount</id>
+  <name>CryptPad Mount</name>
+  <summary>Mount your CryptDrive as a disk</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <developer id="io.github.think_ly">
+    <name>think-ly</name>
+  </developer>
+  <description>
+    <p>
+      A small tray app that mounts your whole CryptPad drive as a disk, so you can browse,
+      open, add, change and delete your files from any program, like a USB drive. Everything stays end-to-end encrypted:
+      data is decrypted locally, exactly like the CryptPad web page does.
+    </p>
+    <p>An independent client, not made or endorsed by the CryptPad team.</p>
+  </description>
+  <launchable type="desktop-id">io.github.think_ly.cryptpad_mount.desktop</launchable>
+  <url type="homepage">https://github.com/think-ly/cryptpad-mount</url>
+  <url type="bugtracker">https://github.com/think-ly/cryptpad-mount/issues</url>
+  <url type="vcs-browser">https://github.com/think-ly/cryptpad-mount</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/think-ly/cryptpad-mount/main/assets/screenshot.png</image>
+      <caption>Signing in</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <recommends>
+    <control>pointing</control>
+  </recommends>
+  <releases>
+    <release version="0.1.0" date="2026-12-05"/>
+  </releases>
+</component>

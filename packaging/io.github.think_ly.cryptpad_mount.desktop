@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=CryptPad Mount
+GenericName=Encrypted drive
+Comment=Mount your CryptDrive as a disk
+Exec=cryptpad-mount
+Icon=io.github.think_ly.cryptpad_mount
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=cryptpad;drive;mount;encrypted;
+StartupWMClass=io.github.think_ly.cryptpad_mount
+StartupNotify=false
