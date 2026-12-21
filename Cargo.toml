@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Mount your CryptPad drive as a disk, from the system tray"
 license = "AGPL-3.0-or-later"
-repository = "https://github.com/think-ly/cryptpad-mount"
+repository = "https://github.com/think-ly/LibreCryptpadMount"
 
 [dependencies]
 anyhow = "1.0.105"

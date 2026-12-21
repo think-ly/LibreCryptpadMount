@@ -17,12 +17,12 @@
     <p>An independent client, not made or endorsed by the CryptPad team.</p>
   </description>
   <launchable type="desktop-id">io.github.think_ly.cryptpad_mount.desktop</launchable>
-  <url type="homepage">https://github.com/think-ly/cryptpad-mount</url>
-  <url type="bugtracker">https://github.com/think-ly/cryptpad-mount/issues</url>
-  <url type="vcs-browser">https://github.com/think-ly/cryptpad-mount</url>
+  <url type="homepage">https://github.com/think-ly/LibreCryptpadMount</url>
+  <url type="bugtracker">https://github.com/think-ly/LibreCryptpadMount/issues</url>
+  <url type="vcs-browser">https://github.com/think-ly/LibreCryptpadMount</url>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/think-ly/cryptpad-mount/main/assets/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/think-ly/LibreCryptpadMount/main/assets/screenshot.png</image>
       <caption>Signing in</caption>
     </screenshot>
   </screenshots>

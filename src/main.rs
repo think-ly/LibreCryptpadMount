@@ -43,7 +43,7 @@ mod x11;
 /// Application ID (reverse DNS of github.com/think-ly). Used for the window
 /// class, launcher, icon, tray item, keyring entry and lock files
 pub const APP_ID: &str = "io.github.think_ly.cryptpad_mount";
-pub const REPO_URL: &str = "https://github.com/think-ly/cryptpad-mount";
+pub const REPO_URL: &str = "https://github.com/think-ly/LibreCryptpadMount";
 
 /// This program's file, for starting more of it. In an AppImage that's the
 /// AppImage itself: the folder it runs from is only there while it runs, is
